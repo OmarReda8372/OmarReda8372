@@ -53,8 +53,8 @@ View Project
 
 🤝 Connect With Me
 
-* 💼 LinkedIn: Omar Reda
-* 💻 GitHub: OmarReda8372
+* 💼 LinkedIn: https://www.linkedin.com/in/omar-reda-3212b83a5?utm_source=share_via&utm_content=profile&utm_medium=member_ios
+* 💻 GitHub: https://github.com/OmarReda8372
 
 ⸻
 
